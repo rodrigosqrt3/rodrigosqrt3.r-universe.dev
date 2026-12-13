@@ -1,0 +1,30 @@
+[
+  {
+    "package": "atropos",
+    "url": "https://github.com/rodrigosqrt3/atropos"
+  },
+  {
+    "package": "EDE",
+    "url": "https://github.com/rodrigosqrt3/EDE"
+  },
+  {
+    "package": "evtests",
+    "url": "https://github.com/rodrigosqrt3/evtests"
+  },
+  {
+    "package": "margEVT",
+    "url": "https://github.com/rodrigosqrt3/margEVT"
+  },
+  {
+    "package": "rmet",
+    "url": "https://github.com/rodrigosqrt3/rmet"
+  },
+  {
+    "package": "Rtwalk",
+    "url": "https://github.com/rodrigosqrt3/Rtwalk"
+  },
+  {
+    "package": "taxodist",
+    "url": "https://github.com/rodrigosqrt3/taxodist"
+  }
+]
